@@ -1,6 +1,6 @@
 ---
 title: "tcplfit2: A Concentration-Response Modeling Utility"
-author: "US EPA's Center for Computational Toxicology and Exposure ccte@epa.gov"
+author: "US EPA Office of Chemical Safety and Pollution Prevention"
 output:
   rmdformats::readthedown:
     fig_retina: false
